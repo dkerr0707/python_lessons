@@ -20,6 +20,7 @@ A collection of standalone Python exercises covering common interview topics, it
 | `min_stack.py` | MinStack with O(1) get_min | O(1) |
 | `longest_substring.py` | Longest substring without repeating chars — sliding window | O(n) |
 | `LRUCache.py` | LRU Cache with O(1) get/put | O(1) |
+| `binary_tree.py` | Binary tree — inorder/preorder/postorder, recursive and iterative (explicit stack) | O(n) |
 
 ## Running
 

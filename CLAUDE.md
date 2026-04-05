@@ -32,6 +32,7 @@ There is no test framework set up — exercises are verified by running them dir
 | `min_stack.py` | MinStack with O(1) get_min using auxiliary min stack |
 | `longest_substring.py` | Longest substring without repeating chars — brute force O(n³) → sliding window O(n) |
 | `LRUCache.py` | LRU Cache with O(1) get/put using OrderedDict |
+| `binary_tree.py` | Binary tree — inorder/preorder/postorder, recursive and iterative (explicit stack) |
 
 ## Session Notes
 
